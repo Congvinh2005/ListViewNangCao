@@ -1,0 +1,94 @@
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:orientation="horizontal"
+    android:padding="10dp"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content">
+
+    <ImageView
+        android:id="@+id/imgAvatar"
+        android:src="@drawable/covietnam"
+        android:layout_width="0dp"
+        android:layout_height="80dp"
+        android:layout_weight="2"
+        android:scaleType="fitCenter"
+        android:adjustViewBounds="true"/>
+<!--         -->
+
+
+    <LinearLayout
+        android:id="@+id/lvThongtin"
+        android:orientation="vertical"
+        android:layout_width="0dp"
+        android:layout_height="wrap_content"
+        android:layout_weight="8"
+        android:layout_marginLeft="10dp">
+
+        <TextView
+            android:id="@+id/txtvTenNuoc"
+            android:layout_marginTop="10dp"
+            android:textStyle="bold"
+            android:textSize="18sp"
+            android:textColor="#121212"
+            android:text="Việt Nam"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content" />
+
+        <LinearLayout
+
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content">
+            <TextView
+                android:textColor="#F20B0B"
+                android:id="@+id/txtvPopulation"
+                android:textSize="16sp"
+                android:text="Population : "
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content" />
+            <TextView
+                android:textColor="#F20B0B"
+                android:textStyle="bold"
+                android:layout_marginLeft="10dp"
+                android:id="@+id/txtvDanSo"
+                android:textSize="17dp"
+                android:text="100000"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content">
+
+            </TextView>
+        </LinearLayout>
+        <LinearLayout
+            android:layout_marginLeft="140dp"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content">
+            <TextView
+                android:id="@+id/txtvArea"
+
+                android:textSize="16sp"
+                android:textColor="#1D1C1C"
+                android:text="Area : "
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content" />
+            <TextView
+                android:textColor="#242323"
+                android:textStyle="bold"
+                android:layout_marginLeft="10dp"
+                android:id="@+id/txtvDienTich"
+                android:textSize="17dp"
+                android:text="900000"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content">
+
+            </TextView>
+            <TextView
+                android:textColor="#242323"
+                android:textStyle="bold"
+                android:layout_marginLeft="1dp"
+                android:textSize="17dp"
+                android:text="km2"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content">
+
+            </TextView>
+        </LinearLayout>
+    </LinearLayout>
+</LinearLayout>

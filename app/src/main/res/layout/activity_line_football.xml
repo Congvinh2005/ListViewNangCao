@@ -1,0 +1,53 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:orientation="horizontal"
+    android:padding="10dp"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent">
+
+    <ImageView
+        android:layout_weight="2"
+        android:id="@+id/imgAvatar"
+        android:src="@drawable/ronando"
+        android:layout_width="80dp"
+        android:layout_height="80dp">
+
+    </ImageView>
+    <LinearLayout
+        android:layout_marginLeft="20dp"
+        android:layout_weight="4"
+        android:id="@+id/lvThongtin"
+        android:orientation="vertical"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content">
+        <TextView
+            android:id="@+id/txtvHoTen"
+            android:textStyle="bold"
+            android:textSize="18dp"
+            android:textColor="#B82727"
+            android:text="Nguyễn Ronaldo"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content">
+
+        </TextView>
+        <TextView
+            android:id="@+id/txtvMoTa"
+            android:layout_marginTop="20dp"
+            android:textSize="13dp"
+            android:textColor="#B82727"
+            android:text="29-12-1997 Hoàng Anh Gia Lai"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content">
+
+        </TextView>
+    </LinearLayout>
+    <ImageView
+        android:id="@+id/imgFlag"
+        android:layout_weight="2"
+        android:layout_marginLeft="30dp"
+        android:src="@drawable/covietnam"
+        android:layout_width="80dp"
+        android:layout_height="80dp">
+
+    </ImageView>
+</LinearLayout>

@@ -1,0 +1,45 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical"
+    android:background="#FFFFFF">
+
+    <LinearLayout
+        android:background="#4B7FCC"
+        android:layout_width="match_parent"
+        android:layout_height="40dp">
+        <ImageView
+            android:layout_gravity="center"
+            android:src="@drawable/danhmucsp"
+            android:layout_width="20dp"
+            android:layout_height="20dp">
+
+        </ImageView>
+        <TextView
+            android:layout_marginLeft="70dp"
+            android:layout_gravity="center"
+            android:textSize="18dp"
+            android:text="Shrine"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content">
+
+        </TextView>
+        <ImageButton
+            android:layout_width="20dp"
+            android:layout_height="20dp">
+
+        </ImageButton>
+
+    </LinearLayout>
+    <GridView
+        android:id="@+id/gridView"
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:numColumns="2"
+        android:horizontalSpacing="8dp"
+        android:verticalSpacing="8dp"
+        android:padding="8dp"
+        android:stretchMode="columnWidth"
+        android:gravity="center"/>
+</LinearLayout>
